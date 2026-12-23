@@ -1,3 +1,13 @@
+## Project retired / unmaintained
+
+This project is no longer maintained. No further updates or security fixes are planned.
+
+The legacy build and test tools are no longer maintained here.
+
+Use Array.prototype.map with Object.entries and Object.fromEntries to group values by index.
+
+---
+
 # split-props
 
 Creates an array of objects reducing property values by index successively
